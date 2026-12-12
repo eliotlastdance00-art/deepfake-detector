@@ -7,9 +7,9 @@ documentation fixes and code are all welcome — in Turkmen, Russian or English.
 
 | I want to… | Where |
 |---|---|
-| report a bug | [New issue → Bug report](https://github.com/eliotlastdance00-art/Find/issues/new/choose) |
-| report a file that was judged wrongly | [New issue → Wrong verdict](https://github.com/eliotlastdance00-art/Find/issues/new/choose) |
-| propose a feature | [New issue → Feature request](https://github.com/eliotlastdance00-art/Find/issues/new/choose) |
+| report a bug | [New issue → Bug report](https://github.com/eliotlastdance00-art/deepfake-detector/issues/new/choose) |
+| report a file that was judged wrongly | [New issue → Wrong verdict](https://github.com/eliotlastdance00-art/deepfake-detector/issues/new/choose) |
+| propose a feature | [New issue → Feature request](https://github.com/eliotlastdance00-art/deepfake-detector/issues/new/choose) |
 | report a security problem | privately, see [SECURITY.md](SECURITY.md) |
 
 Please never attach private media of real people to a public issue.
@@ -19,7 +19,7 @@ Please never attach private media of real people to a public issue.
 Python 3.11–3.13 and Git are required. No GPU and no internet access are needed to run the tests.
 
 ```bash
-git clone https://github.com/eliotlastdance00-art/Find.git && cd Find
+git clone https://github.com/eliotlastdance00-art/deepfake-detector.git && cd deepfake-detector
 python3 -m venv .venv && source .venv/bin/activate     # Windows: py -m venv .venv; .venv\Scripts\Activate.ps1
 pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
 pip install -e ".[dev]"

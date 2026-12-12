@@ -7,7 +7,7 @@ body:
     attributes:
       value: |
         Wrong verdicts are the most useful reports. Please read the
-        [limitations](https://github.com/eliotlastdance00-art/Find#limits) first: some cases
+        [limitations](https://github.com/eliotlastdance00-art/deepfake-detector#limits) first: some cases
         (fully AI-generated pictures, non-speech audio) are known gaps.
   - type: dropdown
     id: kind

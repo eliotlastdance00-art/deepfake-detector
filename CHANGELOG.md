@@ -41,5 +41,5 @@ First public version.
   and neural-codec resynthesis is often missed.
 - A verdict is a model estimate, not proof.
 
-[Unreleased]: https://github.com/eliotlastdance00-art/Find/compare/v0.1.0...HEAD
-[0.1.0]: https://github.com/eliotlastdance00-art/Find/releases/tag/v0.1.0
+[Unreleased]: https://github.com/eliotlastdance00-art/deepfake-detector/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/eliotlastdance00-art/deepfake-detector/releases/tag/v0.1.0

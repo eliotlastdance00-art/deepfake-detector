@@ -13,7 +13,7 @@ authors:
 version: 0.1.0
 date-released: "2026-11-22"
 license: MIT
-repository-code: "https://github.com/eliotlastdance00-art/Find"
+repository-code: "https://github.com/eliotlastdance00-art/deepfake-detector"
 keywords:
   - deepfake detection
   - audio anti-spoofing

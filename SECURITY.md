@@ -14,7 +14,7 @@ Only the latest release and the `main` branch receive fixes.
 Please **do not open a public issue** for a security problem.
 
 Use GitHub's private reporting instead:
-[**Report a vulnerability**](https://github.com/eliotlastdance00-art/Find/security/advisories/new)
+[**Report a vulnerability**](https://github.com/eliotlastdance00-art/deepfake-detector/security/advisories/new)
 (repository → *Security* → *Advisories* → *Report a vulnerability*).
 
 Include what you found, how to reproduce it, and the version or commit. You can expect a first

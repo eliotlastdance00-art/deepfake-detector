@@ -13,13 +13,13 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/eliotlastdance00-art/Find/actions/workflows/ci.yml"><img src="https://github.com/eliotlastdance00-art/Find/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
-  <a href="https://github.com/eliotlastdance00-art/Find/releases"><img src="https://img.shields.io/github/v/release/eliotlastdance00-art/Find?color=6f5cff&label=release" alt="Release"></a>
+  <a href="https://github.com/eliotlastdance00-art/deepfake-detector/actions/workflows/ci.yml"><img src="https://github.com/eliotlastdance00-art/deepfake-detector/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <a href="https://github.com/eliotlastdance00-art/deepfake-detector/releases"><img src="https://img.shields.io/github/v/release/eliotlastdance00-art/deepfake-detector?color=6f5cff&label=release" alt="Release"></a>
   <img src="https://img.shields.io/badge/Python-3.11%20%E2%80%93%203.13-3776AB?logo=python&logoColor=white" alt="Python 3.11–3.13">
   <img src="https://img.shields.io/badge/macOS%20%C2%B7%20Linux%20%C2%B7%20Windows-555" alt="macOS · Linux · Windows">
   <img src="https://img.shields.io/badge/dil-TK%20%C2%B7%20RU%20%C2%B7%20EN-6f5cff" alt="TK · RU · EN">
   <a href="LICENSE"><img src="https://img.shields.io/badge/ygty%C3%BDarnama-MIT-green" alt="MIT"></a>
-  <a href="https://github.com/eliotlastdance00-art/Find/stargazers"><img src="https://img.shields.io/github/stars/eliotlastdance00-art/Find?style=flat&color=f5b301&label=%E2%98%85" alt="Stars"></a>
+  <a href="https://github.com/eliotlastdance00-art/deepfake-detector/stargazers"><img src="https://img.shields.io/github/stars/eliotlastdance00-art/deepfake-detector?style=flat&color=f5b301&label=%E2%98%85" alt="Stars"></a>
 </p>
 
 <p align="center">
@@ -98,8 +98,8 @@ Python ýok, köne ýa-da **3.14 we ondan täze** bolsa (Homebrew häzir şony g
 2\. Ýükläň we gurnaň:
 
 ```bash
-git clone --depth 1 https://github.com/eliotlastdance00-art/Find.git
-cd Find
+git clone --depth 1 https://github.com/eliotlastdance00-art/deepfake-detector.git
+cd deepfake-detector
 python3 -m venv .venv
 source .venv/bin/activate
 pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
@@ -133,8 +133,8 @@ sudo apt update && sudo apt install -y python3 python3-venv python3-pip git   # 
 2\. Ýükläň we gurnaň:
 
 ```bash
-git clone --depth 1 https://github.com/eliotlastdance00-art/Find.git
-cd Find
+git clone --depth 1 https://github.com/eliotlastdance00-art/deepfake-detector.git
+cd deepfake-detector
 python3 -m venv .venv
 source .venv/bin/activate
 pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
@@ -167,8 +167,8 @@ winget install -e --id Git.Git
 2\. Ýükläň we gurnaň:
 
 ```powershell
-git clone --depth 1 https://github.com/eliotlastdance00-art/Find.git
-cd Find
+git clone --depth 1 https://github.com/eliotlastdance00-art/deepfake-detector.git
+cd deepfake-detector
 py -m venv .venv
 .venv\Scripts\Activate.ps1
 pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
@@ -193,8 +193,8 @@ Brauzerde <http://localhost:8000> açyň. `Activate.ps1` «running scripts is di
 <br>
 
 ```bash
-git clone --depth 1 https://github.com/eliotlastdance00-art/Find.git
-cd Find
+git clone --depth 1 https://github.com/eliotlastdance00-art/deepfake-detector.git
+cd deepfake-detector
 docker compose up --build
 ```
 
@@ -208,7 +208,7 @@ Sazlamak isleseňiz: `cp .env.example .env` we içini düzediň.
 | Näme | Nädip |
 |---|---|
 | Ilkinji giriş | Giriş sahypasynda hasap dörediň — **ilkinji hasap administrator bolýar** |
-| Indiki gezek işletmek | `cd Find`, soň `source .venv/bin/activate` (Windows: `.venv\Scripts\Activate.ps1`), soň `dfd serve` |
+| Indiki gezek işletmek | `cd deepfake-detector`, soň `source .venv/bin/activate` (Windows: `.venv\Scripts\Activate.ps1`), soň `dfd serve` |
 | Duruzmak | Terminalda `Ctrl + C` |
 | Täzelemek | `git pull`, soň `pip install -e .` |
 | Başga port | `dfd serve --port 8080` |
@@ -226,7 +226,7 @@ Sazlamak isleseňiz: `cp .env.example .env` we içini düzediň.
 | `JSONDecodeError`, `Unterminated string`, `incomplete-download` (pip-de) | Internet kesildi. Aşakdaky «Haýal internet» usulyny ulanyň (`scripts/fetch_wheels.py`) |
 | Gurnama üstünlikli, ýöne `ModuleNotFoundError: No module named 'dfd'` (macOS, Python 3.13+) | macOS `.venv` içindäki `.pth` faýlyny «gizlin» edip belleýär, Python 3.13 bolsa gizlin `.pth`-ni okamaýar. `-e`-siz guruň: `pip uninstall -y dfd`, soň `pip install .` (her `git pull`-dan soň gaýtalamaly) |
 | `IncompleteRead`, `Connection broken` (PyTorch ýüklenende) | Internet kesildi. Aşakdaky «Haýal internet» usulyny ulanyň |
-| `RPC failed; curl 18` (`git clone`-da) | Internet kesildi. `--depth 1` bilen synaň ýa-da [ZIP](https://github.com/eliotlastdance00-art/Find/archive/refs/heads/main.zip) ýükläň |
+| `RPC failed; curl 18` (`git clone`-da) | Internet kesildi. `--depth 1` bilen synaň ýa-da [ZIP](https://github.com/eliotlastdance00-art/deepfake-detector/archive/refs/heads/main.zip) ýükläň |
 | `Address already in use` | 8000-nji port eýeli: `dfd serve --port 8080` |
 | Ilkinji barlag haýal | Model ýada ilkinji barlagda ýüklenýär; soňkular çalt (wideo ≈10 s) |
 
@@ -270,7 +270,7 @@ pip install -e .
 Kompýutere hiç zat gurmazdan, brauzerde işledip görmek üçin. Mugt GitHub hasaby ýeterlik
 (bank karty gerek däl): aýda 60 sagat, 2 ýadro, 8 GB RAM.
 
-[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/eliotlastdance00-art/Find?quickstart=1)
+[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/eliotlastdance00-art/deepfake-detector?quickstart=1)
 
 1. Ýokardaky düwmä basyň (ýa-da GitHub-da **Code → Codespaces → Create codespace on main**).
 2. Birinji gezek 4–5 minut garaşyň: baglylyklar gurulýar we serwer öz-özünden işe başlaýar
@@ -457,7 +457,7 @@ weights/                modeller we olaryň kartlary (model_card.json)
 ## 🤝 Goşant goşmak
 
 Ýalňyşlyk tapdyňyzmy, faýl nädogry bahalandymy ýa-da teklibiňiz barmy?
-[Täze issue açyň](https://github.com/eliotlastdance00-art/Find/issues/new/choose) — türkmen, rus ýa-da iňlis dilinde.
+[Täze issue açyň](https://github.com/eliotlastdance00-art/deepfake-detector/issues/new/choose) — türkmen, rus ýa-da iňlis dilinde.
 
 | | |
 |---|---|
@@ -485,7 +485,7 @@ available in Turkmen, Russian and English. Everything runs locally; files are no
 **Run it** (Python 3.11–3.13; model weights are in the repository):
 
 ```bash
-git clone --depth 1 https://github.com/eliotlastdance00-art/Find.git && cd Find
+git clone --depth 1 https://github.com/eliotlastdance00-art/deepfake-detector.git && cd deepfake-detector
 python3 -m venv .venv && source .venv/bin/activate      # Windows: py -m venv .venv; .venv\Scripts\Activate.ps1
 pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
 pip install -e .

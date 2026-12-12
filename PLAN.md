@@ -23,7 +23,7 @@ Aşakdaky bölümlerde bulara gapma-garşy zat bar bolsa, **şu ýer dogry**:
 2. **Hili: production derejesi.** Ýönekeý diplom maketi däl — hakyky ulanyp boljak ulgam: arassa arhitektura (clean architecture), SOLID, arassa kod, testler, howpsuzlyk.
 3. **Docker bilen gowşurylýar.** `docker compose up --build` — başga hiç zat gerek däl. Şonuň üçin taýýar agramlar repo-da (`weights/`) saklanýar we obrazyň içine girýär (öňki «.pth git-e goşulmaýar» düzgüni ýatyryldy; diňe `weights/**` rugsat).
 4. **Interfeýs üç dilde:** türkmen (esasy), rus, iňlis. PDF hasabat hem.
-5. **Repo:** <https://github.com/eliotlastdance00-art/Find> (şaha `main`).
+5. **Repo:** <https://github.com/eliotlastdance00-art/deepfake-detector> (şaha `main`).
 6. Hemme zady ädimme-ädim etmeli, hiç zady taşlamaly däl, taýýar bolanda push etmeli.
 7. **(2026-11-21) Her işden öň pikirlenmeli.** Hiç bir işe gönüden-göni başlamaly däl. Tertip:
    (a) meseläni analiz et — näme gerek, näme üçin; (b) başga nähili usullar bar — gerek bolsa internetden gözle;
